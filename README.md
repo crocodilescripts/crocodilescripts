@@ -13,7 +13,7 @@
 
 ## About
 
-I make scripts for FiveM servers (QBCore, other frameworks coming soon): inventory, police, jobs, chat, garages and the small tools every server needs. Each script has English and Romanian, its own config and a focus on low resource usage.
+I make scripts for FiveM servers (QBCore now, other frameworks and **RedM coming soon**): inventory, police, jobs, chat, garages and the small tools every server needs. Each script has English and Romanian, its own config and a focus on low resource usage.
 
 ## Free scripts
 
