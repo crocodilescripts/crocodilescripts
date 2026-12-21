@@ -19,9 +19,9 @@ I make scripts for FiveM servers (QBCore now, other frameworks and **RedM coming
 
 | Script | What it does |
 |---|---|
-| [cs-prompt](https://github.com/mrcrocodilescripts-stack/cs-prompt) | Interaction prompt next to the radar, follows the minimap on any screen size |
-| [cs-target](https://github.com/mrcrocodilescripts-stack/cs-target) | Targeting: hold Alt and click. Works with scripts written for qb-target and ox_target |
-| [cs-progressbar](https://github.com/mrcrocodilescripts-stack/cs-progressbar) | Progress bar with two looks, a slanted bar or a wheel |
+| [cs-prompt](https://github.com/crocodilescripts/cs-prompt) | Interaction prompt next to the radar, follows the minimap on any screen size |
+| [cs-target](https://github.com/crocodilescripts/cs-target) | Targeting: hold Alt and click. Works with scripts written for qb-target and ox_target |
+| [cs-progressbar](https://github.com/crocodilescripts/cs-progressbar) | Progress bar with two looks, a slanted bar or a wheel |
 
 Free to use and modify under CC BY-NC 4.0: keep the credit, do not sell them.
 
